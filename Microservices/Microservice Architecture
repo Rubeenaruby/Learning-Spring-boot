@@ -46,6 +46,7 @@ logging, and tracing solutions (e.g., ELK Stack, Prometheus, Jaeger, etc.) for e
 
 Comparison with Monolith: Difference between Monolithic and Microservice
 Monolith: tightly coupled, single codebase
+
 Monolith
 A monolithic architecture has a single, integrated codebase where all functions are tightly coupled to make the initial developmental 
 stages very easy but by far complicates the process of scaling and maintenance as applications further develop. What it essentially
