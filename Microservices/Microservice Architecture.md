@@ -8,6 +8,7 @@ as HTTP or message queues. Microservices, unlike monolithic architectures, provi
 and easier maintenance. Yet with these advantages come challenges such as coordinating services and handling data. Enterprises 
 like Netflix and Amazon are adopting microservice architecture to give a competitive edge in deployment preparation and system 
 resilience.
+<img width="1143" height="592" alt="image" src="https://github.com/user-attachments/assets/f4224ec1-a4ef-45b1-8545-1c0506c921ac" />
 
 Monolith vs Microservice
 
@@ -46,6 +47,7 @@ logging, and tracing solutions (e.g., ELK Stack, Prometheus, Jaeger, etc.) for e
 
 Comparison with Monolith: Difference between Monolithic and Microservice
 Monolith: tightly coupled, single codebase
+<img width="1088" height="470" alt="image" src="https://github.com/user-attachments/assets/db754410-ce77-4dd4-9cc8-de047505ad7e" />
 
 Monolith
 A monolithic architecture has a single, integrated codebase where all functions are tightly coupled to make the initial developmental 
@@ -53,6 +55,8 @@ stages very easy but by far complicates the process of scaling and maintenance a
 requires is the whole system getting scaled together since updating one component will affect almost the whole system.
 
 Microservices: loosely coupled, multiple independent services
+<img width="1553" height="685" alt="image" src="https://github.com/user-attachments/assets/bc6a3707-fc63-473f-8930-eb6ebd37120c" />
+
 Microservice
 Unlike this, microservices architecture has applications in the wave of breaking the system down into small independent services that 
 accomplish specific functionalities. This can lead to independent resource scaling, provisioning, and easier maintenance.
