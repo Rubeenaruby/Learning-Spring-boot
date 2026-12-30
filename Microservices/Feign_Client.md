@@ -1,7 +1,10 @@
 What is Feign Client in Spring Boot?
+
 Feign Client is a declarative REST client provided by Spring Cloud OpenFeign. It helps one microservice communicate with another 
 microservice without manually writing HTTP request code.
+
 In simple words:
+
 Instead of writing RestTemplate or RestClient code to call another service, you create a Java interface and annotate it with @FeignClient.
 
 Feign automatically generates the implementation and handles the HTTP communication.
