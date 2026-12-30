@@ -116,6 +116,3 @@ fault tolerance, which enable teams to develop and deploy services independently
 and consistency, microservices provide long-term benefits like shortened cycles of development and system reliability and are suitable
 for large, dynamic systems.
 
-Want to Master Spring Boot and Land Your Dream Job?
-Struggling with coding interviews? Learn Data Structures & Algorithms (DSA) with our expert-led course. Build strong problem-solving 
-skills, write optimized code, and crack top tech interviews with ease
